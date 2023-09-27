@@ -3,34 +3,6 @@ Software Requirements Document
 
 Version 1.0
 
-## Table of Contents
-1. [Introduction](#1-introduction)
-    1.1 [Product Scope](#11-product-scope)
-    1.2 [Project Scope](#12-project-scope)
-    1.3 [Product Value](#13-product-value)
-    1.4 [Intended Audience](#14-intended-audience)
-    1.5 [Definitions and Acronyms](#15-definitions-and-acronyms)
-2. [System Features & Functional Requirements](#2-system-features--functional-requirements)
-    2.1 [Account Creation and Login](#21-account-creation-and-login)
-    2.2 [Selling a Book](#22-selling-a-book)
-    2.3 [Buying a Book](#23-buying-a-book)
-    2.4 [System Workflow](#24-system-workflow)
-    2.5 [Administrative Functions](#25-administrative-functions)
-3. [External Interface Requirements](#3-external-interface-requirements)
-    3.1 [User Interfaces](#31-user-interfaces)
-    3.2 [Hardware Interfaces](#32-hardware-interfaces)
-    3.3 [Software Interfaces](#33-software-interfaces)
-    3.4 [Communication Interfaces](#34-communication-interfaces)
-4. [Non-Functional Requirements](#4-non-functional-requirements)
-    4.1 [Integrity](#41-integrity)
-    4.2 [Performance](#42-performance)
-    4.3 [Capacity](#43-capacity)
-    4.4 [Compatibility](#44-compatibility)
-    4.5 [Reliability & Availability](#45-reliability--availability)
-    4.6 [Maintainability](#46-maintainability)
-    4.7 [Scalability](#47-scalability)
-    4.8 [Usability](#48-usability)
-
 ## 1) Introduction
 ### 1.1) Product Scope 
 The finished product is a mobile application, compatible with Android devices. Hofstra University students will have the ability to create an account, which allows them to buy and sell used textbooks from fellow students. Users interested in selling may post textbook listings, informing buyers of the textbook’s information and its physical condition. Users interested in buying can utilize the in-app search function, where they may search by ISBN number, author, or title and browse through a collection of relevant textbook listings. Once the user has chosen a listing, they may connect to the seller. At this point, the application will connect both parties via email. The finished product will not facilitate the actual transaction, but serves a bridge for buyer-seller communication.
